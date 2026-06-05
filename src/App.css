@@ -202,3 +202,62 @@ footer {
   background: #054293;
   color: rgba(255, 255, 255, 0.8);
 }
+
+@media (max-width: 768px) {
+  header {
+    padding: 0.6rem 1rem;
+  }
+
+  .logo {
+    height: 36px;
+  }
+
+  nav {
+    gap: 0.75rem;
+  }
+
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  section {
+    padding: 4rem 1.25rem;
+  }
+
+  #inicio {
+    padding: 8rem 1.25rem 6rem;
+  }
+
+  #inicio h1 {
+    font-size: 2rem;
+  }
+
+  #inicio h1 span {
+    font-size: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proyectos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #que-hacemos h2,
+  #proyectos h2,
+  #contacto h2 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #inicio h1 {
+    font-size: 1.6rem;
+  }
+
+  .grid,
+  .proyectos-grid {
+    gap: 1rem;
+  }
+}
